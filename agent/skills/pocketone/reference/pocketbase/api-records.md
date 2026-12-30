@@ -1091,7 +1091,7 @@ pb.authStore.clear();
 
 ```
 {
-  "otpId": "X3VlEWE0ZG4qnpS"
+  "otpId": "5omejKvd8ZwfV2O"
 }
 ```
 
